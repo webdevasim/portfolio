@@ -1,0 +1,677 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asim Sheikh — Computer Science Teacher &amp; Web Development Educator</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B45309',
+        'light-primary': '#003A3E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F5257',
+        'light-on-primary-container': '#89C4C9',
+        'light-secondary': '#4D6264',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0E7E9',
+        'light-on-secondary-container': '#53686A',
+        'light-tertiary': '#582400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7C3500',
+        'light-on-tertiary-container': '#FFA46F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#F7F9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#DBE4E5',
+        'light-on-surface-variant': '#404849',
+        'light-outline': '#707979',
+        'light-outline-variant': '#BFC8C9',
+        'dark-primary': '#96D0D6',
+        'dark-on-primary': '#00363A',
+        'dark-primary-container': '#0F5257',
+        'dark-on-primary-container': '#89C4C9',
+        'dark-secondary': '#B4CBCD',
+        'dark-on-secondary': '#1F3436',
+        'dark-secondary-container': '#384D4F',
+        'dark-on-secondary-container': '#A6BDBF',
+        'dark-tertiary': '#FFB68E',
+        'dark-on-tertiary': '#532200',
+        'dark-tertiary-container': '#7C3500',
+        'dark-on-tertiary-container': '#FFA46F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#404849',
+        'dark-on-surface-variant': '#BFC8C9',
+        'dark-outline': '#899293',
+        'dark-outline-variant': '#404849',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Minimal Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="font-title text-title-lg text-light-on-surface tracking-tight hover:text-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="title-lg">Asim Sheikh</span>
+        </a>
+        <nav aria-label="Primary sections" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#experience" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#skills" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#education" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Education</span>
+          </a>
+        </nav>
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Contact</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 max-w-5xl w-full mx-auto px-gutter-lg md:px-gutter-xl py-12 md:py-16 flex flex-col gap-16">
+
+      <!-- Editorial Split Hero -->
+      <section aria-labelledby="hero-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start pt-4 pb-12 border-b border-light-outline-variant">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Indore, Madhya Pradesh, India</span>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h1 id="hero-heading" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              <span data-design-text-token="display-lg">Asim Sheikh</span>
+            </h1>
+            <p class="font-title text-headline-md text-light-primary text-balance">
+              <span data-design-text-token="headline-md">Computer Science Teacher | Python &amp; Web Development Educator</span>
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md max-w-prose">
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              <span data-design-text-token="body-lg">Passionate Computer Science Educator and Software Developer with 3+ years of teaching experience and a background in software engineering. Experienced in teaching Python programming, Web Development, JavaScript, HTML, CSS, and modern programming concepts to students of diverse age groups and skill levels.</span>
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              <span data-design-text-token="body-md">Successfully taught 1,000+ students through structured, interactive, and project-based learning approaches—combining practical software development experience with a student-focused methodology to foster computational thinking, creativity, and independent learning.</span>
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="https://amazingasim.github.io/portfolio/" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">language</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Visit Portfolio</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#projects" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Selected Projects</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Key Figures & Contact Card -->
+        <aside class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-2 gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">1,000+</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Students Taught</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">3+ yrs</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Teaching &amp; Dev</span>
+              </div>
+            </div>
+
+            <div id="contact" class="flex flex-col gap-gutter-sm">
+              <h2 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">
+                <span data-design-text-token="label-sm">Direct Contact</span>
+              </h2>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-light-on-surface-variant">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">call</span>
+                  <span data-design-text-token="body-md">[Your Phone Number]</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">mail</span>
+                  <span data-design-text-token="body-md">[Your Professional Email]</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">person</span>
+                  <span data-design-text-token="body-md">[Your LinkedIn URL]</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">link</span>
+                  <a href="https://amazingasim.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="text-light-primary hover:underline truncate">
+                    <span data-design-text-token="body-md">amazingasim.github.io/portfolio</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Professional Experience -->
+      <section id="experience" aria-labelledby="experience-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-light-outline-variant">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <h2 id="experience-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            <span data-design-text-token="headline-lg">Professional Experience</span>
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-xs">
+            <span data-design-text-token="body-md">Combining practical frontend engineering with structured, student-centred computer science instruction.</span>
+          </p>
+        </div>
+
+        <div class="lg:col-span-8 flex flex-col gap-gutter-xl">
+          <!-- Role 1: CodeYoung -->
+          <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface">
+                  <span data-design-text-token="title-lg">CodeYoung — Web Development &amp; Python Trainer</span>
+                </h3>
+                <span class="font-label text-label-sm text-accent">
+                  <span data-design-text-token="label-sm">Current Teaching Role</span>
+                </span>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums shrink-0">
+                <span data-design-text-token="label-sm">2023 – Present</span>
+              </span>
+            </header>
+
+            <ul class="grid grid-cols-1 gap-gutter-sm font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+              <li><span data-design-text-token="body-md">Delivered structured online programming and web development lessons to students from different age groups and learning backgrounds.</span></li>
+              <li><span data-design-text-token="body-md">Taught Python programming fundamentals, including variables, data types, conditional statements, loops, functions, and object-oriented programming concepts.</span></li>
+              <li><span data-design-text-token="body-md">Guided students in developing websites using HTML, CSS, and JavaScript.</span></li>
+              <li><span data-design-text-token="body-md">Introduced students to programming logic, computational thinking, debugging, and problem-solving techniques.</span></li>
+              <li><span data-design-text-token="body-md">Designed practical coding exercises and project-based assignments to reinforce theoretical concepts.</span></li>
+              <li><span data-design-text-token="body-md">Helped students build interactive applications and independent programming projects.</span></li>
+              <li><span data-design-text-token="body-md">Adapted teaching methodologies according to individual student learning speeds and abilities.</span></li>
+              <li><span data-design-text-token="body-md">Successfully taught and mentored 1,000+ students.</span></li>
+            </ul>
+          </article>
+
+          <!-- Role 2: Eulogik -->
+          <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface">
+                  <span data-design-text-token="title-lg">Eulogik — JavaScript Developer</span>
+                </h3>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant shrink-0">
+                <span data-design-text-token="label-sm">Software Development Experience</span>
+              </span>
+            </header>
+
+            <ul class="grid grid-cols-1 gap-gutter-sm font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+              <li><span data-design-text-token="body-md">Developed and maintained web applications using JavaScript and modern frontend technologies.</span></li>
+              <li><span data-design-text-token="body-md">Worked on implementing interactive user interfaces and application functionality.</span></li>
+              <li><span data-design-text-token="body-md">Collaborated with development teams to troubleshoot issues and improve application performance.</span></li>
+              <li><span data-design-text-token="body-md">Applied programming principles, debugging techniques, and software development best practices.</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Technical Skills (Interactive Tabs) -->
+      <section id="skills" aria-labelledby="skills-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-light-outline-variant">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <h2 id="skills-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            <span data-design-text-token="headline-lg">Technical Skills</span>
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-xs">
+            <span data-design-text-token="body-md">Core languages, full-stack web technologies, and foundational computer science concepts.</span>
+          </p>
+        </div>
+
+        <div class="lg:col-span-8">
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+            <div role="tablist" aria-label="Technical skill categories" class="flex flex-wrap items-center gap-gutter-xs border-b border-light-outline-variant">
+              <button role="tab" id="tab-all" aria-selected="true" aria-controls="panel-all" tabindex="0" class="skill-tab px-4 py-2.5 border-b-2 border-light-primary text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none">
+                <span data-design-text-token="label-lg">All</span>
+              </button>
+              <button role="tab" id="tab-languages" aria-selected="false" aria-controls="panel-languages" tabindex="-1" class="skill-tab px-4 py-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none">
+                <span data-design-text-token="label-lg">Languages</span>
+              </button>
+              <button role="tab" id="tab-web" aria-selected="false" aria-controls="panel-web" tabindex="-1" class="skill-tab px-4 py-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none">
+                <span data-design-text-token="label-lg">Web Dev</span>
+              </button>
+              <button role="tab" id="tab-backend" aria-selected="false" aria-controls="panel-backend" tabindex="-1" class="skill-tab px-4 py-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none">
+                <span data-design-text-token="label-lg">Backend &amp; DB</span>
+              </button>
+              <button role="tab" id="tab-tools" aria-selected="false" aria-controls="panel-tools" tabindex="-1" class="skill-tab px-4 py-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none">
+                <span data-design-text-token="label-lg">Tools</span>
+              </button>
+              <button role="tab" id="tab-cs" aria-selected="false" aria-controls="panel-cs" tabindex="-1" class="skill-tab px-4 py-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none">
+                <span data-design-text-token="label-lg">CS Concepts</span>
+              </button>
+            </div>
+
+            <!-- Panel: All -->
+            <div role="tabpanel" id="panel-all" aria-labelledby="tab-all" tabindex="0" class="skill-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider"><span data-design-text-token="label-sm">Programming Languages</span></h3>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Python</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">JavaScript</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">PHP</span></span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider"><span data-design-text-token="label-sm">Web Development</span></h3>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">HTML5</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">CSS3</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">React.js</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Next.js</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Node.js</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Express.js</span></span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider"><span data-design-text-token="label-sm">Backend &amp; Database</span></h3>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">MongoDB</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">MySQL</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">REST APIs</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">PHP Backend Development</span></span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider"><span data-design-text-token="label-sm">Development Tools</span></h3>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Git &amp; GitHub</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">VS Code</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Docker</span></span>
+                  <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Postman</span></span>
+                </div>
+              </div>
+
+              <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+                <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider"><span data-design-text-token="label-sm">Computer Science Concepts</span></h3>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Programming Fundamentals</span></span>
+                  <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Object-Oriented Programming</span></span>
+                  <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Data Structures &amp; Algorithms</span></span>
+                  <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Computational Thinking</span></span>
+                  <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Problem Solving</span></span>
+                  <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Debugging</span></span>
+                  <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Database Fundamentals</span></span>
+                  <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Software Development Principles</span></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel: Languages -->
+            <div role="tabpanel" id="panel-languages" aria-labelledby="tab-languages" tabindex="0" hidden class="skill-panel flex flex-wrap gap-gutter-sm">
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Python</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">JavaScript</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">PHP</span></span>
+            </div>
+
+            <!-- Panel: Web -->
+            <div role="tabpanel" id="panel-web" aria-labelledby="tab-web" tabindex="0" hidden class="skill-panel flex flex-wrap gap-gutter-sm">
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">HTML5</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">CSS3</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">React.js</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Next.js</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Node.js</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Express.js</span></span>
+            </div>
+
+            <!-- Panel: Backend -->
+            <div role="tabpanel" id="panel-backend" aria-labelledby="tab-backend" tabindex="0" hidden class="skill-panel flex flex-wrap gap-gutter-sm">
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">MongoDB</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">MySQL</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">REST APIs</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">PHP Backend Development</span></span>
+            </div>
+
+            <!-- Panel: Tools -->
+            <div role="tabpanel" id="panel-tools" aria-labelledby="tab-tools" tabindex="0" hidden class="skill-panel flex flex-wrap gap-gutter-sm">
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Git &amp; GitHub</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">VS Code</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Docker</span></span>
+              <span class="px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Postman</span></span>
+            </div>
+
+            <!-- Panel: CS Concepts -->
+            <div role="tabpanel" id="panel-cs" aria-labelledby="tab-cs" tabindex="0" hidden class="skill-panel flex flex-wrap gap-gutter-sm">
+              <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Programming Fundamentals</span></span>
+              <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Object-Oriented Programming</span></span>
+              <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Data Structures &amp; Algorithms</span></span>
+              <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Computational Thinking</span></span>
+              <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Problem Solving</span></span>
+              <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Debugging</span></span>
+              <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Database Fundamentals</span></span>
+              <span class="px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-lg text-light-on-surface"><span data-design-text-token="label-lg">Software Development Principles</span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Projects -->
+      <section id="projects" aria-labelledby="projects-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-light-outline-variant">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <h2 id="projects-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            <span data-design-text-token="headline-lg">Selected Projects</span>
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-xs">
+            <span data-design-text-token="body-md">Additional development projects and practical work available through GitHub and portfolio.</span>
+          </p>
+        </div>
+
+        <div class="lg:col-span-8 grid grid-cols-1 gap-gutter-md">
+          <!-- COMPONENT: card-interactive -->
+          <a href="https://amazingasim.github.io/portfolio/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm hover:-translate-y-0.5 transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col sm:flex-row sm:items-baseline gap-gutter-xs sm:gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">Personal Developer Portfolio</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">amazingasim.github.io/portfolio</p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-hover:text-light-primary transition-colors duration-state-change shrink-0" aria-hidden="true">arrow_outward</span>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Showcase of teaching resources, frontend engineering work, and educator background.
+              </p>
+            </div>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="https://amazingasim.github.io/quiz_react_app" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm hover:-translate-y-0.5 transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col sm:flex-row sm:items-baseline gap-gutter-xs sm:gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">React Quiz Application</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">amazingasim.github.io/quiz_react_app</p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-hover:text-light-primary transition-colors duration-state-change shrink-0" aria-hidden="true">arrow_outward</span>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Interactive quiz platform built with React.js for rapid knowledge checks and student engagement.
+              </p>
+            </div>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="https://spentaconsulting.com/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm hover:border-light-primary hover:shadow-sm hover:-translate-y-0.5 transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col sm:flex-row sm:items-baseline gap-gutter-xs sm:gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">Spenta Consulting</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">spentaconsulting.com</p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-hover:text-light-primary transition-colors duration-state-change shrink-0" aria-hidden="true">arrow_outward</span>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Production consulting web presence engineered for clarity, responsiveness, and speed.
+              </p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Teaching & Professional Strengths -->
+      <section aria-labelledby="strengths-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-light-outline-variant">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <h2 id="strengths-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            <span data-design-text-token="headline-lg">Teaching &amp; Professional Strengths</span>
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-xs">
+            <span data-design-text-token="body-md">Pedagogical practices honed across hundreds of live and project-based coding sessions.</span>
+          </p>
+        </div>
+
+        <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Student-Centred Teaching</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Project-Based Learning</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Lesson Planning &amp; Concept Explanation</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Differentiated Instruction</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Practical Coding Demonstrations</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Student Mentoring</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Technical Problem Solving</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Online Teaching &amp; Virtual Classroom Management</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm py-gutter-xs border-b border-light-outline-variant sm:col-span-2">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Communication &amp; Collaboration</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Professional Development -->
+      <section id="education" aria-labelledby="education-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-light-outline-variant">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <h2 id="education-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            <span data-design-text-token="headline-lg">Education &amp; Training</span>
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-xs">
+            <span data-design-text-token="body-md">Academic foundation in engineering paired with intensive full-stack specialization.</span>
+          </p>
+        </div>
+
+        <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Education</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Bachelor of Engineering (BE)</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">2016 – 2020</p>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Technocrats Institute of Technology, Bhopal
+              </p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Professional Development</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">MEAN Stack Masters Program — Simplilearn</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">January 2021 – June 2021</p>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Comprehensive training in full-stack web development, including MongoDB, Express.js, Angular, and Node.js.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Career Objective -->
+      <section aria-labelledby="objective-heading" class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <h2 id="objective-heading" class="font-label text-label-sm text-light-primary uppercase tracking-wider">
+            <span data-design-text-token="label-sm">Career Objective</span>
+          </h2>
+          <p class="font-title text-headline-md text-light-on-surface text-pretty">
+            <span data-design-text-token="headline-md">Seeking a Computer Science Teacher / ICT Teacher position in an institution that values practical technology education, innovative teaching methodologies, and the development of students&#39; digital and computational skills.</span>
+          </p>
+        </div>
+        <div class="shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Connect with Asim</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-light-on-surface-variant">
+        <p class="font-body text-body-md">
+          <span data-design-text-token="body-md">Asim Sheikh — Computer Science Teacher &amp; Web Development Educator</span>
+        </p>
+        <p class="font-label text-label-sm">
+          <span data-design-text-token="label-sm">Indore, Madhya Pradesh, India</span>
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.skill-tab');
+      const panels = document.querySelectorAll('.skill-panel');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const targetId = tab.getAttribute('aria-controls');
+
+          tabs.forEach((t) => {
+            const isSelected = t === tab;
+            t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            t.setAttribute('tabindex', isSelected ? '0' : '-1');
+            t.classList.toggle('border-light-primary', isSelected);
+            t.classList.toggle('text-light-primary', isSelected);
+            t.classList.toggle('border-transparent', !isSelected);
+            t.classList.toggle('text-light-on-surface-variant', !isSelected);
+          });
+
+          panels.forEach((panel) => {
+            if (panel.id === targetId) {
+              panel.removeAttribute('hidden');
+            } else {
+              panel.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
